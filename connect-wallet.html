@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html translate="no">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="globals.css" />
+    <link rel="stylesheet" href="styleguide.css" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="shortcut icon" href="http://127.0.0.1:5500/assets/images/img_storefront.svg" type="image/x-icon">
+    <style>
+
+      .wallet-hero {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 30px;
+        padding: 80px 195px;
+        position: relative;
+        align-self: stretch;
+        width: 100%;
+        flex: 0 0 auto;
+        background-color: var(--background);
+        text-align: center;
+      }
+
+      .wallet-hero h1 {
+        font-family: var(--h1-work-sans-font-family);
+        font-weight: var(--h1-work-sans-font-weight);
+        color: var(--white);
+        font-size: 48px;
+        letter-spacing: var(--h1-work-sans-letter-spacing);
+        line-height: var(--h1-work-sans-line-height);
+        margin: 0;
+      }
+
+      .wallet-hero p {
+        font-family: var(--body-text-work-sans-font-family);
+        font-weight: var(--body-text-work-sans-font-weight);
+        color: var(--white);
+        font-size: var(--body-text-work-sans-font-size);
+        max-width: 600px;
+      }
+
+      .homepage-desktop .wallet-cards-section {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 60px;
+        padding: 80px 195px;
+        position: relative;
+        align-self: stretch;
+        width: 100%;
+        flex: 0 0 auto;
+        background-color: var(--background);
+      }
+
+      .wallet-section-headline {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        position: relative;
+        flex: 0 0 auto;
+      }
+
+      .wallet-section-headline h2 {
+        font-family: var(--h3-work-sans-font-family);
+        font-weight: var(--h3-work-sans-font-weight);
+        color: var(--white);
+        font-size: var(--h3-work-sans-font-size);
+        margin: 0;
+      }
+
+      .wallet-section-headline p {
+        font-family: var(--body-text-work-sans-font-family);
+        font-weight: var(--body-text-work-sans-font-weight);
+        color: var(--white);
+        font-size: var(--body-text-work-sans-font-size);
+        margin: 0;
+      }
+
+      .wallet-cards-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 40px;
+        width: 100%;
+        max-width: 1400px;
+      }
+
+      .wallet-card {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        padding: 40px;
+        position: relative;
+        background-color: #3b3b3b;
+        border-radius: 20px;
+        transition: all 0.3s ease;
+        cursor: pointer;
+      }
+
+      .wallet-card:hover {
+        transform: scale(0.98);
+        background-color: #4a4a4a;
+      }
+
+      .wallet-icon {
+        width: 100px;
+        height: 100px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+        background: linear-gradient(135deg, #a259ff, #6f42c1);
+      }
+
+      .wallet-icon img {
+        width: 60px;
+        height: 60px;
+      }
+
+      .wallet-card-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        width: 100%;
+      }
+
+      .wallet-card-title {
+        font-family: var(--h5-work-sans-font-family);
+        font-weight: var(--h5-work-sans-font-weight);
+        color: var(--white);
+        font-size: var(--h5-work-sans-font-size);
+        margin: 0;
+      }
+
+      .wallet-card-desc {
+        font-family: var(--body-text-work-sans-font-family);
+        font-weight: var(--body-text-work-sans-font-weight);
+        color: rgba(255, 255, 255, 0.7);
+        font-size: 14px;
+        text-align: center;
+        margin: 0;
+      }
+
+      .wallet-connect-btn {
+        all: unset;
+        box-sizing: border-box;
+        display: inline-flex;
+        height: 45px;
+        align-items: center;
+        justify-content: center;
+        padding: 0px 30px;
+        position: relative;
+        background-color: var(--call-to-action);
+        border-radius: 20px;
+        transition: all 0.3s ease;
+        cursor: pointer;
+        font-family: "Work Sans", Helvetica;
+        font-weight: 600;
+        color: #ffffff;
+        font-size: 14px;
+        width: 100%;
+      }
+
+      .wallet-connect-btn:hover {
+        transform: scale(0.95);
+        background-color: #8a4fd6;
+      }
+
+      .wallet-connect-btn:active {
+        transform: scale(0.9);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="homepage-desktop">
+      <div class="navigation">
+        <div class="nav-logo">
+          <div class="logo">
+            <img class="storefront" src="assets/images/img_storefront.svg" />
+            <img class="NFT-marketplace" src="assets/images/img_nft_marketplace.svg" />
+          </div>
+        </div>
+        <button class="hamburger-menu" id="hamburgerBtn" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <div class="nav-nav-menu" id="navMenu">
+          <a href="marketplace.html"><div class="div"><div class="button">Marketplace</div></div></a>
+          <a href="rankings.html"><div class="div"><div class="button">Rankings</div></div></a>
+          <a href="connect-wallet.html"><div class="div"><div class="button">Connect a wallet</div></div></a>
+          <a href="register.html"><div class="sign-up">
+            <img class="img" src="assets/images/img_user.svg" />
+            <div class="button">Sign Up</div>
+          </div></a>
+        </div>
+      </div>
+
+      <div class="wallet-hero">
+        <h1>Connect Your Wallet</h1>
+        <p>Connect your cryptocurrency wallet to start buying, selling, and collecting NFTs on our marketplace.</p>
+      </div>
+
+      <div class="wallet-cards-section">
+        <div class="wallet-section-headline">
+          <h2>Choose Your Wallet</h2>
+          <p>Select your preferred wallet provider to get started</p>
+        </div>
+
+        <div class="wallet-cards-container">
+          <div class="wallet-card">
+            <div class="wallet-icon">
+              <img src="https://c.animaapp.com/mimzazk2fu1xp8/img/paintbrush.svg" alt="MetaMask" />
+            </div>
+            <div class="wallet-card-content">
+              <h3 class="wallet-card-title">MetaMask</h3>
+              <p class="wallet-card-desc">Browser extension and mobile wallet</p>
+              <button class="wallet-connect-btn">Connect MetaMask</button>
+            </div>
+          </div>
+
+          <div class="wallet-card">
+            <div class="wallet-icon">
+              <img src="https://c.animaapp.com/mimzazk2fu1xp8/img/swatches.svg" alt="WalletConnect" />
+            </div>
+            <div class="wallet-card-content">
+              <h3 class="wallet-card-title">WalletConnect</h3>
+              <p class="wallet-card-desc">Connect any compatible wallet</p>
+              <button class="wallet-connect-btn">Connect WalletConnect</button>
+            </div>
+          </div>
+
+          <div class="wallet-card">
+            <div class="wallet-icon">
+              <img src="https://c.animaapp.com/mimzazk2fu1xp8/img/musicnotes.svg" alt="Coinbase" />
+            </div>
+            <div class="wallet-card-content">
+              <h3 class="wallet-card-title">Coinbase Wallet</h3>
+              <p class="wallet-card-desc">Self-hosted cryptocurrency wallet</p>
+              <button class="wallet-connect-btn">Connect Coinbase</button>
+            </div>
+          </div>
+
+          <div class="wallet-card">
+            <div class="wallet-icon">
+              <img src="https://c.animaapp.com/mimzazk2fu1xp8/img/camera.svg" alt="Ledger" />
+            </div>
+            <div class="wallet-card-content">
+              <h3 class="wallet-card-title">Ledger</h3>
+              <p class="wallet-card-desc">Hardware wallet for maximum security</p>
+              <button class="wallet-connect-btn">Connect Ledger</button>
+            </div>
+          </div>
+
+          <div class="wallet-card">
+            <div class="wallet-icon">
+              <img src="https://c.animaapp.com/mimzazk2fu1xp8/img/videocamera.svg" alt="Trezor" />
+            </div>
+            <div class="wallet-card-content">
+              <h3 class="wallet-card-title">Trezor</h3>
+              <p class="wallet-card-desc">Hardware wallet with top security</p>
+              <button class="wallet-connect-btn">Connect Trezor</button>
+            </div>
+          </div>
+
+          <div class="wallet-card">
+            <div class="wallet-icon">
+              <img src="https://c.animaapp.com/mimzazk2fu1xp8/img/magicwand.svg" alt="Trust Wallet" />
+            </div>
+            <div class="wallet-card-content">
+              <h3 class="wallet-card-title">Trust Wallet</h3>
+              <p class="wallet-card-desc">Mobile wallet with multi-chain support</p>
+              <button class="wallet-connect-btn">Connect Trust Wallet</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
